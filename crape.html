@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crape · anastasiia.vysh.art</title>
+    <meta name="description" content="Crape — photography series by Anastasiia Vyshnevska.">
+    <meta property="og:title" content="Crape · anastasiia.vysh.art">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://Anastasiia-Vysh-Art.github.io/crape.html">
+    <meta property="og:image" content="https://Anastasiia-Vysh-Art.github.io/images/crape_01.jpg">
+    <meta property="og:description" content="Crape — photography series by Anastasiia Vyshnevska.">
+    <link rel="icon" href="favicon.ico?v=2" sizes="any">
+    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .crape-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+            max-width: 1400px;
+            margin: 0 auto 70px;
+            padding: 0 20px;
+        }
+        .crape-gallery-item {
+            aspect-ratio: 2 / 3;
+            overflow: hidden;
+            background: #f8f8f6;
+        }
+        .crape-gallery-item img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            cursor: pointer;
+            transition: transform .3s ease;
+        }
+        .crape-gallery-item img:hover { transform: scale(1.02); }
+        @media (max-width: 600px) {
+            .crape-gallery { gap: 8px; padding: 0 8px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">anastasiia.vysh.art</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" data-lang="en">Home</a><a href="index.html" data-lang="uk" style="display:none;">Головна</a></li>
+                <li class="dropdown">
+                    <a href="#" data-lang="en" class="dropbtn">Projects ▾</a>
+                    <a href="#" data-lang="uk" class="dropbtn" style="display:none;">Проєкти ▾</a>
+                    <ul class="dropdown-content">
+                        <li><a href="black-swan.html" data-lang="en">The Black Swan</a><a href="black-swan.html" data-lang="uk" style="display:none;">Чорний лебідь</a></li>
+                        <li><a href="monumental.html" data-lang="en">Monumental</a><a href="monumental.html" data-lang="uk" style="display:none;">Монументальне</a></li>
+                        <li><a href="disrupt.html" data-lang="en">DISRUPT</a><a href="disrupt.html" data-lang="uk" style="display:none;">DISRUPT</a></li>
+                        <li><a href="white-noise.html" data-lang="en">The White Noise</a><a href="white-noise.html" data-lang="uk" style="display:none;">The White Noise</a></li>
+                        <li><a href="crape.html" data-lang="en">Crape</a><a href="crape.html" data-lang="uk" style="display:none;">Crape</a></li>
+                    </ul>
+                </li>
+                <li><a href="photography.html" data-lang="en">Photography</a><a href="photography.html" data-lang="uk" style="display:none;">Фотографія</a></li>
+                <li><a href="about.html" data-lang="en">About</a><a href="about.html" data-lang="uk" style="display:none;">Про мене</a></li>
+                <li><button id="lang-switch" class="lang-btn">UA</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="project-section">
+        <div class="project-intro">
+            <h2>Crape</h2>
+        </div>
+        <div class="crape-gallery">
+            <div class="crape-gallery-item"><img src="images/crape_01.jpg" alt="Crape, photograph 1" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_02.jpg" alt="Crape, photograph 2" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_03.jpg" alt="Crape, photograph 3" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_04.jpg" alt="Crape, photograph 4" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_05.jpg" alt="Crape, photograph 5" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_06.jpg" alt="Crape, photograph 6" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_07.jpg" alt="Crape, photograph 7" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_08.jpg" alt="Crape, photograph 8" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_09.jpg" alt="Crape, photograph 9" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_10.jpg" alt="Crape, photograph 10" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_11.jpg" alt="Crape, photograph 11" class="clickable"></div>
+            <div class="crape-gallery-item"><img src="images/crape_12.jpg" alt="Crape, photograph 12" class="clickable"></div>
+        </div>
+    </section>
+
+    <div id="image-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modal-image" alt="Expanded photograph">
+    </div>
+
+    <footer>
+        <p data-lang="en">© 2026 anastasiia.vysh.art · Site on GitHub Pages</p>
+        <p data-lang="uk" style="display:none;">© 2026 anastasiia.vysh.art · Сайт на GitHub Pages</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const langBtn = document.getElementById('lang-switch');
+            let currentLang = localStorage.getItem('lang') || 'en';
+            function applyLanguage(lang) {
+                document.querySelectorAll('[data-lang]').forEach(el => {
+                    el.style.display = el.getAttribute('data-lang') === lang ? '' : 'none';
+                });
+                langBtn.textContent = lang === 'en' ? 'UA' : 'EN';
+            }
+            applyLanguage(currentLang);
+            langBtn.addEventListener('click', function() {
+                currentLang = currentLang === 'en' ? 'uk' : 'en';
+                localStorage.setItem('lang', currentLang);
+                applyLanguage(currentLang);
+            });
+            document.querySelectorAll('.dropbtn').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    this.closest('.dropdown').classList.toggle('active');
+                });
+            });
+            const modal = document.getElementById('image-modal');
+            const modalImg = document.getElementById('modal-image');
+            document.querySelectorAll('.crape-gallery img').forEach(img => {
+                img.addEventListener('click', function() {
+                    modal.style.display = 'flex';
+                    modalImg.src = this.src;
+                });
+            });
+            modal.querySelector('.modal-close').addEventListener('click', () => modal.style.display = 'none');
+            modal.addEventListener('click', e => { if (e.target === modal) modal.style.display = 'none'; });
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') modal.style.display = 'none'; });
+        });
+    </script>
+</body>
+</html>

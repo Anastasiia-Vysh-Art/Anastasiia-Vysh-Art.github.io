@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crape · anastasiia.vysh.art</title>
-    <meta name="description" content="Crape — photography series by Anastasiia Vyshnevska.">
+    <meta name="description" content="Crape explores displacement, memory and the fragile connection to home through the Irish pancake tradition and the metaphor of the first imperfect pancake.">
     <meta property="og:title" content="Crape · anastasiia.vysh.art">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://Anastasiia-Vysh-Art.github.io/crape.html">
     <meta property="og:image" content="https://Anastasiia-Vysh-Art.github.io/crape_01.jpg">
-    <meta property="og:description" content="Crape — photography series by Anastasiia Vyshnevska.">
+    <meta property="og:description" content="Crape explores displacement, memory and the fragile connection to home through the Irish pancake tradition and the metaphor of the first imperfect pancake.">
     <link rel="icon" href="favicon.ico?v=2" sizes="any">
     <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
@@ -17,18 +17,38 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
     <link rel="stylesheet" href="style.css">
     <style>
+        .crape-intro {
+            max-width: 1000px;
+            margin: 0 auto 28px;
+            padding: 0 30px;
+            text-align: center;
+        }
+        .crape-intro p {
+            color: #444;
+            font-size: 1.02rem;
+            line-height: 1.65;
+            margin: 0 auto;
+            max-width: 900px;
+            text-align: justify;
+        }
         .crape-gallery {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 20px;
-            max-width: 1400px;
-            margin: 0 auto 70px;
-            padding: 0 20px;
+            grid-template-rows: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            width: min(100% - 32px, 1500px);
+            height: min(68vh, 760px);
+            min-height: 520px;
+            margin: 0 auto 35px;
         }
         .crape-gallery-item {
-            aspect-ratio: 2 / 3;
+            min-width: 0;
+            min-height: 0;
             overflow: hidden;
             background: #f8f8f6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
         .crape-gallery-item img {
             width: 100%;
@@ -36,11 +56,18 @@
             display: block;
             object-fit: contain;
             cursor: pointer;
-            transition: transform .3s ease;
         }
-        .crape-gallery-item img:hover { transform: scale(1.02); }
-        @media (max-width: 600px) {
-            .crape-gallery { gap: 8px; padding: 0 8px; }
+        @media (max-width: 700px) {
+            .crape-intro { margin-bottom: 20px; padding: 0 18px; }
+            .crape-intro p { font-size: .9rem; }
+            .crape-gallery {
+                width: calc(100% - 16px);
+                height: auto;
+                min-height: 0;
+                grid-template-rows: repeat(4, 22vw);
+                gap: 5px;
+                margin-bottom: 24px;
+            }
         }
     </style>
 </head>
@@ -69,8 +96,12 @@
     </nav>
 
     <section class="project-section">
-        <div class="project-intro">
+        <div class="project-intro" style="margin-bottom:24px;">
             <h2>Crape</h2>
+        </div>
+        <div class="crape-intro">
+            <p data-lang="en">After moving from Ukraine to Ireland, the tradition of Irish pancakes became an unexpected thread connecting me to the idea of home. The saying that the first pancake is always a mess became a metaphor for life before and after the war: an imperfect beginning, a rupture, and the attempt to make sense of what remains. Through this work, I reflect on how art can bring a fragile sense of order amid tragedy, burning and destruction.</p>
+            <p data-lang="uk" style="display:none;">Після переїзду з України до Ірландії традиція ірландських млинців стала несподіваною ниткою, що пов’язала мене з відчуттям дому. Вислів про те, що перший млинець завжди невдалий, перетворився на метафору життя до і після війни: недосконалого початку, розриву та спроби осмислити те, що залишилося. У цій роботі я розмірковую про те, як мистецтво може створювати крихке відчуття порядку посеред трагедії, вогню та руйнування.</p>
         </div>
         <div class="crape-gallery">
             <div class="crape-gallery-item"><img src="crape_01.jpg" alt="Crape, photograph 1" class="clickable"></div>
